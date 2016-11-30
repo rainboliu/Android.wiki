@@ -1,6 +1,6 @@
 # Customize Loading Progress  
    * 效果图   
-![](https://github.com/rainboliu/Android/blob/master/icon_progressdialog.png)
+![icon_progressdialog](https://github.com/rainboliu/Android/blob/master/icon_progressdialog.png)
 
    * 定义Dialog布局文件(layout/progress_view.xml)  
 ```xml  
