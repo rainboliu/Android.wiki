@@ -1,6 +1,6 @@
 # Customize Loading Progress  
-   * 效果图  
-![](file:///C:/Users/rainbo_liu.CHINA/Desktop/Screenshot_20161130-034706.png)  
+   * 效果图   
+
 
    * 定义Dialog布局文件(layout/progress_view.xml)  
 ```xml  
