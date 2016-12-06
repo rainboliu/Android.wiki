@@ -2,3 +2,5 @@
 
 # [Instagram](https://www.behance.net/gallery/19745639/Instagram-Redesign)  
 
+![profile](https://github.com/rainboliu/Android/blob/master/images/instagram_profile_shot.jpg)  
+![explore](https://github.com/rainboliu/Android/blob/master/images/instagram_explore_shot.jpg)
