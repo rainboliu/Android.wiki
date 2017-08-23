@@ -63,7 +63,7 @@
 ```  
     缺点：Animation只能运行一次，Dialog重启之后Animation不再运行  
       - 自定义Dialog子类：  
-```  
+```java  
     class LoadingDialog extends Dialog {
         private ImageView mImageView;
         private Animation mAnimation;
