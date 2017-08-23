@@ -1,4 +1,3 @@
-# Terminate connect Android phone with WIFI  
 * Connect phone with USB  
 * View phone IP (make sure that the phone connected to internet)  
 ```
