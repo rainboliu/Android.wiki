@@ -48,6 +48,7 @@
    * 使用  
       - 定义共有方法：  
     ```java  
+
     public static Dialog createLoadingDialog(Context context) {  
         LayoutInflater inflater = LayoutInflater.from(context);  
         View v = inflater.inflate(R.layout.layout_loading_dialog, null);        // 得到加载view  
@@ -64,6 +65,7 @@
     缺点：Animation只能运行一次，Dialog重启之后Animation不再运行  
       - 自定义Dialog子类：  
     ```java  
+
     class LoadingDialog extends Dialog {
         private ImageView mImageView;
         private Animation mAnimation;
